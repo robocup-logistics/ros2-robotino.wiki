@@ -14,9 +14,9 @@ It further uses the [RobotinoAPI2](https://doc.openrobotino.org/download/Robotin
 
 Additionally, we recommend modifications to the rpcd service, which otherwise requires root permissions to access the hardware (e.g., to connect to it via this driver).
 
-#### Grant robotio user permanent hardware access
+#### Grant robotio user temporary hardware access
 
-While the service is running
+While the service is running, modify the permission of the temporary socket file to gain user permissions until restart:
 
     sudo chown robotino:robotino /tmp/__REC__RPC__12080__
     sudo chmod 777 /tmp/__REC__RPC__12080__
