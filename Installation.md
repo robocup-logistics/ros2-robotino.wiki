@@ -44,13 +44,10 @@ After installing ROS2 and creating the workspace, clone this repository in your 
     cd ~/robotino_driver_ws/src
     git clone https://github.com/carologistics/robotino-driver.git
 
-## Building:
 To build the workspace, run the following command in the root of your workspace:
 
     cd ~/robotino_driver_ws
     colcon build --symlink-install
-
-If the build is successful, you should see the message "Finished [build] target(s) in [time]s."
 
 Then, source the workspace by running the following command:
 
