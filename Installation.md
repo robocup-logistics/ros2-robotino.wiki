@@ -14,14 +14,14 @@ It further uses the [RobotinoAPI2](https://doc.openrobotino.org/download/Robotin
 
 Additionally, we recommend modifications to the rpcd service, which otherwise requires root permissions to access the hardware (e.g., to connect to it via this driver).
 
-#### Grant robotio user temporary hardware access
+#### Grant robotio User Temporary Hardware Access
 
 While the service is running, modify the permission of the temporary socket file to gain user permissions until restart:
 
     sudo chown robotino:robotino /tmp/__REC__RPC__12080__
     sudo chmod 777 /tmp/__REC__RPC__12080__
 
-#### Grant robotio user permanent hardware access
+#### Grant robotio User Permanent Hardware Access
 The service file is located in `/etc/systemd/system/rpcd.service` and by launching it as robotino user it resolves permission issues when connecting to it.
 Just add the following lines under the `[Service]` tag in this file:
 
