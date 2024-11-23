@@ -35,7 +35,7 @@ Then restart the service:
     sudo systemctl restart rpcd.service
 
 
-### Installing from source:
+### Source Installation
 ATTENTION: These commands assume that you have created a workspace called "robotino_driver_ws" in your home directory. If you used a different directory or name, please adjust the commands accordingly.
 
 After installing ROS2 and creating the workspace, clone this repository in your workspace:
